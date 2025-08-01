@@ -51,7 +51,7 @@ Click Save.
 <img width="1900" height="911" alt="Screenshot 2025-08-01 12 28 58 PM" src="https://github.com/user-attachments/assets/1a1ae478-57c9-45bf-8a3e-71b13be70049" />
 
 
-Task 2. Create a custom grouping
+## Task 2. Create a custom grouping
 The Group custom field type lets you create ad hoc custom groups for dimensions and custom dimensions without needing to use logical functions in Looker expressions or needing to develop CASE WHEN logic in sql parameters or type: case fields.
 
 This can be helpful when you want to assign fixed labels or category names to values that match specific conditions, for example, by grouping specific states or countries into regions or order costs into categories.
@@ -81,7 +81,7 @@ The result will be a view of the average cost of various product names grouped b
 
 
 
-Task 3. Adding a filter to a custom measure
+## Task 3. Adding a filter to a custom measure
 Now that you have a view of the average cost of various product names grouped by Pacific Northwest and Other, say you wanted to only view products with an average cost greater than $200 (USD).
 
 To enhance the current view do the following:
@@ -97,7 +97,7 @@ You will now see a filtered view with only the average of cost products greater 
 
 
 
-Task 4. Using table calculations
+## Task 4. Using table calculations
 Say you wanted to understand the count of orders for each item in the view from the last section. To filter the view further you could add the Order Count and use the Percentage of Column quick calculation to get an idea of how popular a product is by the State Groups custom field created earlier in this lab.
 
 Under Order Items section, click Order Count to add it to the view.
